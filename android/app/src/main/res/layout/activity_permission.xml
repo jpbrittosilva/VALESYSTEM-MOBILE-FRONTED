@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:gravity="center"
+    android:background="#FFFFFF"> <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Permissões Necessárias"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:textAlignment="center"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/txtDescricao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Para que o ValeSystem funcione plenamente, precisamos de acesso aos seguintes recursos:"
+        android:textSize="16sp"
+        android:textColor="#666666"
+        android:textAlignment="center"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/txtLista"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="• Localização (Mapas)\n• Câmera (Fotos)\n• Microfone (Áudio)\n• Contatos (Sincronização)"
+        android:textSize="15sp"
+        android:textColor="#444444"
+        android:lineSpacingExtra="8dp"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btnPermissoes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Conceder Permissões"
+        android:padding="12dp"
+        android:textAllCaps="true"
+        android:backgroundTint="#2196F3"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
